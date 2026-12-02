@@ -1,0 +1,6 @@
+/* Sunnypatch Garden page styles. */
+body { margin: 0; background: #20301f; font-family: Georgia, serif; }
+.wrap { min-height: 100vh; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 10px; }
+canvas#game { background: #f7efdc; border: 4px solid #5b4632; border-radius: 12px; box-shadow: 0 12px 40px rgba(0,0,0,.45); cursor: none; }
+.hint { color: #d8e6c8; font-size: 15px; margin: 0; text-align: center; max-width: 1280px; }
+.sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); }
